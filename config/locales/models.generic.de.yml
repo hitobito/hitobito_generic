@@ -60,6 +60,3 @@ de:
           by_anyone: Ja, durch Mitglieder und Dritte
         nationality: Nationalität
         title: Titel
-
-  new_attribute: "Neue Attribute können direkt in der Datei hinzugefügt werden"
-  test_key: "wird nur zum Testing der Transifex Integration verwendet"
