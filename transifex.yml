@@ -1,0 +1,11 @@
+# Konfiguration der Transifex-GitHub-Integration (ADR-013).
+# Solange diese Datei existiert, überspringt das Release-Script tx push/pull.
+filters:
+  - filter_type: file
+    file_format: YML
+    source_language: de
+    source_file: config/locales/models.generic.de.yml
+    translation_files_expression: 'config/locales/models.generic.<lang>.yml'
+    # Unübersetzte Keys mit dem deutschen Text (ADR-010/011), wie tx pull
+    # --mode sourceastranslation im Release-Script.
+    mode: sourceastranslation
